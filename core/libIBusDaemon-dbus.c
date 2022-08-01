@@ -25,11 +25,11 @@
 #include <sys/types.h>
 #include <sys/stat.h>
 #include <pthread.h>
+#include <glib.h>
 #ifdef __cplusplus
 extern "C" 
 {
 #endif
-#include <glib.h>
 #ifdef __cplusplus
 }
 #endif 
