@@ -495,6 +495,7 @@ IARM_Result_t IARM_Bus_RemoveEventHandler(const char *ownerName, IARM_EventId_t 
                 
                 /* Remove from the Master Event List */
                 m_eventHandlerList = g_list_remove(m_eventHandlerList, (void *)cctx);
+                retCode = IARM_RESULT_SUCCESS;
 
                 /* Now search that if we have still same event registered with diff handler */
                 if( NULL == g_list_find_custom(m_eventHandlerList,cctx,_Is_Context_Matching) )
